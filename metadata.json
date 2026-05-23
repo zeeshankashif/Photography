@@ -1,0 +1,6 @@
+{
+  "name": "Dark Photographer Portfolio",
+  "description": "An immersive scrollytelling photographer portfolio featuring smooth momentum scrolling, custom image reveal masks, and elegant scroll-triggered typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
